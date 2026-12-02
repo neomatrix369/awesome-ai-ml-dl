@@ -194,6 +194,7 @@ Awesome Artificial Intelligence, Machine Learning and Deep Learning as we learn 
   - [Tutorials](./blogs/tutorials/) - Step-by-step tutorials
 
 ### Reference Materials
+- [Botstest](https://botstest.com/) - Robotics and embodied AI directory connecting robot model profiles with development tools, datasets, and learning roadmaps.
 - [Cheatsheets](./reference/cheatsheets.md#cheatsheets)
 - [Articles, papers, code, data, courses](./reference/articles-papers-code-data-courses.md#articles-papers-code-data-courses)
 - [Research Papers](./papers/README.md) - Curated research papers and academic resources
