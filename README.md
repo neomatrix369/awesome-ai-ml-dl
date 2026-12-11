@@ -180,6 +180,7 @@ Awesome Artificial Intelligence, Machine Learning and Deep Learning as we learn 
 
 ## Learning Resources
 
+- [EmbodiedCN](https://embodiedcn.com/) - Free, source-verified directory of 628 humanoid robot models, 250 manufacturers, 826 configurations, spec comparisons, and developer SDK resources (also in [French — Entropy Robot](https://entropyrobot.com/) and [Spanish — LookForBot](https://lookforbot.com/)).
 ### Courses & Competitions
 - [Courses](courses.md)
 - [Competitions](competitions.md)
