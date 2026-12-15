@@ -108,6 +108,7 @@ Several tools and frameworks have emerged to simplify the development of AI agen
 *   **Google A2A (Agents for Automation):** While specific public details might vary, Google has research and products focused on AI agents for automating tasks and processes.
 *   **Google GenAI (Generative AI):** Google offers a suite of Generative AI tools and models (e.g., Gemini) that can be the core "Model" component of AI agents, providing powerful language understanding and generation capabilities. This includes Vertex AI for building and deploying AI models.
 *   **[grugbot420](https://github.com/grug-group420/grugbot420):** A neuromorphic cognitive engine in Julia for multi-model AI orchestration. Deploys domain-expert AI specimens through architectural configuration rather than traditional training. MIT licensed.
+*   **[Health Vietnam](https://github.com/healthvietnam/healthvietnam.com):** Open 15-language evidence-based health directory (8 live editions + 7 global gateways) with 5 installable `SKILL.md` clinical/nutrition agent skills, a zero-auth Remote Streamable HTTP MCP server (`https://healthvietnam.com/mcp`), and 16 core browser-private clinical calculators (WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, FIB-4, HbA1c; 37 stateless calculators exposed via MCP/JSON APIs). CC BY 4.0.
 *   **Other tools:** Many other specialized tools exist for aspects like vector databases (e.g., Pinecone, Weaviate) for semantic search, workflow orchestration (e.g., Apache Airflow with AI plugins), and more.
 
 ## Examples
