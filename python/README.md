@@ -47,6 +47,7 @@ A comprehensive guide to Python programming for artificial intelligence, machine
 - [Regex](https://lnkd.in/gzUahNV)
 - [Introduction to Python](https://simpliv-wordpress-com.cdn.ampproject.org/c/s/simpliv.wordpress.com/2019/06/27/best-way-to-learn-python-step-by-step-guide/amp/)
 - [Learn Python](https://www.learnpython.org/)
+- [Paul's Python Course](https://paulspythoncourse.com) - Free browser-based course where you learn by building 116 projects, from print() to machine learning.
 - [Python 3 Tutorial](https://docs.python.org/3/tutorial/)
 
 ### Online Python REPLs & Editors
