@@ -225,6 +225,8 @@ Awesome Artificial Intelligence, Machine Learning and Deep Learning as we learn 
 - [Tests & Testing](./reference/julia-python-and-r.md#testing)
 - [Best Practices](README-details.md#best-practices)
 - [WFGY Problem Map](https://github.com/onestardao/WFGY/blob/main/ProblemMap/README.md) - Structured 16-problem checklist for diagnosing common RAG and LLM failure modes.
+- [Voice Agent Benchmark Landscape](https://github.com/Sophon-LLC/voice-agent-benchmark-landscape) - MIT/CC0 source-audited catalog of 16 public speech, ASR, diarization, meeting-transcription, and voice-agent benchmarks with a zero-dependency Node CLI validator and archived Zenodo DOI.
+- [Office & PDF Local Fidelity and Redaction Hygiene Benchmark](https://github.com/Sophon-LLC/office-pdf-local-fidelity-benchmark) - MIT deterministic 25-fixture diagnostic corpus and zero-dependency Python 3.10+ CLI auditor for PDF black-box redaction leaks (/CropBox, overlay boxes, AcroForm, XMP) and OOXML (.docx/.xlsx/.pptx) structural fidelity.
 
 ## Reference Materials
 
