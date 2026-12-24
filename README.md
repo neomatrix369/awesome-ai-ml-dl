@@ -166,6 +166,7 @@ Awesome Artificial Intelligence, Machine Learning and Deep Learning as we learn 
 ### Ethics & Governance
 - [Ethics / altruistic motives](README-details.md#ethics--altruistic-motives)
 - [Ethics & Governance](./blogs/ethics-governance/README.md)
+- [Lynx Tech Blog](https://blog.lynxflow.co/en/) - Bilingual AI/ML engineering blog featuring 140 original deep-research empirical benchmarks (LoRA fine-tuning, LLM inference, computer-use agents), paired with a 410-tool AI directory at [lynxflow.co](https://www.lynxflow.co/).
 
 ## Data & Analytics
 
