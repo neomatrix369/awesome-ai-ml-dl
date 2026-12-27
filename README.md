@@ -218,6 +218,7 @@ Awesome Artificial Intelligence, Machine Learning and Deep Learning as we learn 
 - [Frameworks & Libraries](./tools/README.md#machine-learning-frameworks)
 - [Ivy Tendril](https://github.com/Ivy-Interactive/Ivy-Tendril) - Open-source agentic software factory with an amazing UI that handles parallel Git worktrees for you, complete with programmatic verifications and fast review loops
 - [YYLO](https://github.com/yylo-dev/yylo) - Open-source command-line orchestrator for coding agents that runs each task in a dedicated git worktree with a typed task ledger and validation, review, and merge boundaries
+- [advanced-hybrid-rag](https://github.com/ShashankS1011/advanced-hybrid-rag) - Python library for document question answering with BM25 and ChromaDB retrieval, FlashRank reranking, citations, and Streamlit and FastAPI interfaces.
 - [Machine Learning](./reference/julia-python-and-r.md#machine-learning)
 - [Deep Learning](./reference/julia-python-and-r.md#deep-learning)
 
