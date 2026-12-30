@@ -273,6 +273,7 @@ Back to [main page (table of contents)](../README.md)
 
 ## Large Language Models (LLMs)
 
+- [Fornax4j](https://github.com/liberation-data/fornax4j) - Runs open models for text, images, speech and music on the GPU inside the JVM, through llama.cpp, stable-diffusion.cpp, whisper.cpp and other native engines via Java's FFM API.
 - [Java ML Dev Videos on YouTube: Naive Bayes w/ JAVA - Tutorial 01](https://www.youtube.com/watch?v=mrP4CyW4tKA&frags=pl%2Cwn)
 
 ## Notebooks
