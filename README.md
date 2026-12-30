@@ -57,6 +57,7 @@ Navigation: [Home](./README.md) · 🗂️ [Reference](./reference/README.md) ·
 - Polish: add Shields.io badges to Data, Tools, and Notebooks READMEs (`c223509`)
 - Polish: add Shields.io badges to Reference, Infrastructure, Domains index and domain landing pages (`d5208e9`)
 <!-- whatsnew:end -->
+- [Alook](https://alook.ai) - Open-source (Apache-2.0) multiplayer AI team chat for teams, clients & local coding agents (Claude Code, Codex, OpenCode) with zero per-seat fees and zero model markup ([GitHub](https://github.com/alookai/alook)).
 
 
 ## Start here
