@@ -313,6 +313,7 @@ Please have a look at the [CONTRIBUTING](CONTRIBUTING.md) guidelines, also have 
 
 ## ✨ Generative AI
 
+  - [AI Engineer Roadmap 2027](https://github.com/vincere-mori/ai-engineer-roadmap/blob/main/README.en.md) - Build a support assistant and test retrieval, retries and release criteria using 96 saved questions.
   - [Generative Adversarial Networks (GANs) Specialization Coursera](https://www.coursera.org/specializations/generative-adversarial-networks-gans)
 - [The Neural Aesthetic (Gene Kogan)](https://www.youtube.com/watch?v=Bh5zb-IssWQ&list=PL_78NoHMtmJqYCjuxhKNLkFbg14lWfcW-)
   - [06 Generative models](https://www.youtube.com/watch?v=U_u5CuLGVSc)
