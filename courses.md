@@ -147,6 +147,7 @@ A curated list of courses for learning AI, ML, DL, and related topics.
     - [11: Neuroevolution - The Nature of Code](https://www.youtube.com/watch?v=lu5ul7z4icQ&list=PLRqwX-V7Uu6Yd3975YwxrR0x40XGJ_KGO)
 - [coursera](https://www.coursera.org/)
 - [ML Crash course by Google](https://developers.google.com/machine-learning/crash-course/prereqs-and-prework)
+- [ML Engineer Roadmap 2027](https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/README.en.md) - Rebuild customer histories from delayed orders and compare a churn model with a recency rule across shifts.
 - [ML Recipes course by Josh Gordon](https://www.youtube.com/playlist?list=PLOU2XLYxmsIIuiBfYad6rFYQU_jL2ryal)
   - [Week 1](https://www.youtube.com/watch?v=cKxRvEZd3Mw)
   - [Week 2](https://www.youtube.com/watch?v=tNa99PG8hR8)
