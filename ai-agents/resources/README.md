@@ -53,6 +53,7 @@ This section highlights specific open-source MCP server and client implementatio
 
 ## Tools (General Purpose for Agent Development)
 
+*   **[agentest](https://github.com/srpadmanabhuni/agentest)**: AiEnsured agentest, an Agentic AI Testing platform. Checks recorded AI agent traces offline with deterministic rules and works in pytest.
 *   **[LangSmith](https://www.langchain.com/langsmith)**: A platform by Langchain for debugging, testing, evaluating, and monitoring LLM applications. Crucial for understanding and improving agent behavior.
 *   **[Pydantic](https://pydantic-docs.helpmanual.io/)**: A Python library for data validation and settings management using Python type hints. Extremely useful for defining schemas for tool inputs/outputs and agent configurations.
 *   **[FastAPI](https://fastapi.tiangolo.com/)**: A modern, fast web framework for building APIs with Python. Often used to expose agent capabilities as services.
